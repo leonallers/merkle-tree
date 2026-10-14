@@ -1,0 +1,12 @@
+# IDE
+.idea/
+
+# Rust
+/target
+
+# enviroment
+
+# runtime
+
+# local
+/local/
