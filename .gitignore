@@ -4,9 +4,14 @@
 # Rust
 /target
 
+# OS
+.DS_Store
+
 # enviroment
 
 # runtime
 
 # local
 /local/
+test/
+tree_example/
